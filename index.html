@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="12月26日（土）LTC成田にて開催します。開場10:00、開会式11:30。チーム分け・プログラム・アクセス・持ち物のご案内です。">
 <meta name="theme-color" content="#2962d6">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -349,15 +349,15 @@ main { padding: 26px 16px 36px; display: grid; gap: 30px; }
 /* タブ */
 .tabs {
   position: fixed; z-index: 60; left: 50%; bottom: 0; transform: translateX(-50%); width: min(100%, 520px); margin: 0;
-  padding: 8px 10px calc(10px + env(safe-area-inset-bottom, 0px));
+  padding: 10px 12px max(14px, calc(6px + env(safe-area-inset-bottom, 0px)));
   background: radial-gradient(rgba(29,111,224,.15) 1.6px, transparent 1.8px) 0 0 / 12px 12px, var(--sky-light);
   border-top: 3px solid var(--ink); box-shadow: 0 -4px 14px rgba(0,0,0,.18);
 }
-body { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
-.tabs-in { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
+body { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+.tabs-in { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
 .tab {
-  font: inherit; font-family: var(--display); font-size: 12.5px; line-height: 1.15; color: var(--ink); white-space: nowrap;
-  min-height: 48px; padding: 4px 1px; background: #fff; border: var(--line); border-radius: 8px;
+  font: inherit; font-family: var(--display); font-size: clamp(10px, 2.85vw, 12.5px); letter-spacing: -.02em; line-height: 1.15; color: var(--ink); white-space: nowrap;
+  min-height: 50px; padding: 6px 3px; background: #fff; border: var(--line); border-radius: 8px;
   box-shadow: 2px 3px 0 var(--ink); cursor: pointer; display: grid; place-items: center; gap: 1px;
 }
 .tab { position: relative; overflow: visible; }
@@ -370,7 +370,7 @@ body { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
 .tab[aria-selected="true"] .tab-ic { opacity: 1; transform: translate(-50%, 0) scale(1) rotate(-8deg); animation: icBob 1.6s ease-in-out .45s infinite alternate; }
 @keyframes icBob { from { transform: translate(-50%, 0) scale(1) rotate(-8deg); } to { transform: translate(-50%, -3px) scale(1) rotate(6deg); } }
 @media (prefers-reduced-motion: reduce) { .tab-ic { transition: none; } .tab[aria-selected="true"] .tab-ic { animation: none; } }
-.tab small { font-family: var(--body); font-weight: 900; font-size: 9px; color: var(--muted); }
+.tab small { font-family: var(--body); font-weight: 900; font-size: clamp(8px, 2.3vw, 9px); letter-spacing: 0; color: var(--muted); }
 .tab[aria-selected="true"] { background: var(--red); color: #fff; transform: translate(1px, 2px); box-shadow: 1px 1px 0 var(--ink); }
 .tab[aria-selected="true"] small { color: var(--yellow); }
 .pane { display: grid; gap: 30px; scroll-margin-top: 80px; }
@@ -592,7 +592,7 @@ html.lb-on, html.lb-on body { overflow: hidden; }
         <button class="tab" type="button" role="tab" id="tab-bring" data-pane="bring" aria-controls="pane-bring" aria-selected="false" tabindex="-1"><svg class="tab-ic" viewBox="0 0 40 40" aria-hidden="true"><use href="#ic-bring"/></svg>持ち物<small>プチ情報</small></button>
       </div>
     </nav>
-    <p class="updated">最終更新 <time id="upd" datetime="2026-12-03T08:04+09:00">2026/12/03（木）08:04</time></p>
+    <p class="updated">最終更新 <time id="upd" datetime="2026-12-03T08:14+09:00">2026/12/03（木）08:14</time></p>
 
 
     <div class="pane" id="pane-info" role="tabpanel" aria-labelledby="tab-info">
